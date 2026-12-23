@@ -1,65 +1,33 @@
-# 👋 Olá! Eu sou Marcus Vinicius
+# Olá! Eu sou Marcus Vinicius dos Santos Silva
 
-🎓 Estudante de Ciência da Computação | 👨‍💻 Desenvolvedor Fullstack  
-🌎 Salvador - BA | 🇧🇷 Brasil  
-📧 marcus-vinicius-2001@hotmail.com  
+**Analista de Suporte de TI N1/N2 · Desenvolvedor Fullstack Júnior**
 
----
+📍 Salvador/BA, Brasil · 🌐 Busco oportunidade **CLT 100% remota** · Disponibilidade imediata
 
-## 📈 GitHub Stats
+## Sobre mim
 
-| <img src="https://github-readme-stats.vercel.app/api?username=ulchin2&show_icons=true&theme=tokyonight&hide=issues" height="180em" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ulchin2&layout=compact&theme=tokyonight" height="180em" /> |
-|:--:|:--:|
+- 🛠️ **Suporte de TI N1/N2 — 4 anos** de experiência, com GLPI, Windows Server/Active Directory e AWS.
+- 💻 **Desenvolvimento Fullstack — 2 anos** com TypeScript, React, Node.js e Python, APIs REST, PostgreSQL/MongoDB e Docker.
+- 🤖 Experiência com **agentes de IA e LLMs** aplicados a fluxos de trabalho e automação.
+- 🎓 **Ciência da Computação — Unifacs** (desde 2021, conclusão em dezembro de 2026).
+- 🗣️ **Inglês C2** — EF SET 80/100.
+
+## Tecnologias
+
+- **Front-end:** TypeScript, React, HTML5, CSS3
+- **Back-end:** Node.js, Python, APIs REST
+- **Banco de dados:** PostgreSQL, MongoDB
+- **Infraestrutura e suporte:** Windows Server, Active Directory, AWS, Docker, GLPI
+
+## Projetos em destaque
+
+- [url-shortenerv2](https://github.com/ulchin2/url-shortenerv2) — Encurtador de URLs fullstack (React, TypeScript, Node.js, Express, MongoDB) com analytics de cliques e Docker.
+- [via-cep-app](https://github.com/ulchin2/via-cep-app) — Consulta de CEPs via API ViaCEP (React, TypeScript, Material UI), com histórico e exportação em TXT/PDF.
+- [devboard](https://github.com/ulchin2/devboard) — Projeto Devboard em Next.js/TypeScript.
+
+## Contato
+
+- 📧 [ulchindev@gmail.com](mailto:ulchindev@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/ulchin)
 
 ![snake gif](https://raw.githubusercontent.com/ulchin2/ulchin2/refs/heads/output/snake.svg)
-
-
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Rafa-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-</div>
-
----
-
-## 🚀 Sobre mim
-
-Sou um desenvolvedor fullstack com mais de 3 anos de experiência em tecnologia, combinando vivência em suporte técnico (N1/N2) com desenvolvimento de software moderno. Atuo principalmente com **React**, **Node.js**, **TypeScript** e **Python**, e estou sempre buscando criar soluções escaláveis e com impacto real.
-
-Atualmente trabalho no **Ministério Público do Estado da Bahia**, onde desenvolvi uma **API de encurtamento de links** e contribuo com a nova **plataforma de processos unificados** da instituição.
-
----
-
-## 🛠️ Tecnologias e Ferramentas
-
-- **Front-end:** React, Next.js, TypeScript, HTML5, CSS3
-- **Back-end:** Node.js, Express, Python
-- **Banco de dados:** MongoDB, PostgreSQL, Redis
-- **Cloud & DevOps:** AWS (EC2, S3, Lambda), Docker, Git, Vercel, Azure AD
-- **Metodologias:** Scrum, Kanban, Agile
-
----
-
-## 🏆 Destaques
-
-- 🏅 **Vencedor do Hackathon Neoenergia** – projeto de eficiência energética
-- ⚙️ **Criador de uma API de Encurtador de Links** com autenticação via Azure
-- 🧠 Participação no **Hackathon Petrobras**, utilizando Python, Pandas e Keras para análise de dados industriais
-
----
-
-## 📫 Conecte-se comigo
-
-<div> 
-  <a href="https://www.youtube.com/channel/" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/_ulchin" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- </a> 
-  <a href = "mailto:marcus-vinicius-2001@hotmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/ulchin" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div>
-
----
